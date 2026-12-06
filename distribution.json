@@ -1481,6 +1481,17 @@
           }
         },
         {
+          "id": "generated.file:EventoPST-1.20.1:config/bbs/assets/audio/Gears-sounds.ogg",
+          "name": "config/bbs/assets/audio/Gears-sounds.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 235485,
+            "path": "config/bbs/assets/audio/Gears-sounds.ogg",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/bbs/assets/audio/Gears-sounds.ogg",
+            "MD5": "0dfe87693da93c73082d1f02b94bac64"
+          }
+        },
+        {
           "id": "generated.file:EventoPST-1.20.1:config/bbs/assets/audio/helicopter-ambience-353004.ogg",
           "name": "config/bbs/assets/audio/helicopter-ambience-353004.ogg",
           "type": "File",
@@ -1764,6 +1775,17 @@
             "path": "config/bbs/assets/audio/screem.ogg",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/bbs/assets/audio/screem.ogg",
             "MD5": "c4ed4f0533ab6a6aaf3880d8c97583ed"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/bbs/assets/audio/sonido-de-brazo-robotico.ogg",
+          "name": "config/bbs/assets/audio/sonido-de-brazo-robotico.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 31318,
+            "path": "config/bbs/assets/audio/sonido-de-brazo-robotico.ogg",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/bbs/assets/audio/sonido-de-brazo-robotico.ogg",
+            "MD5": "d6178a31763811560880b762128b2b79"
           }
         },
         {
