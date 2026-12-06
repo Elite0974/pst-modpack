@@ -612,9 +612,9 @@
           "name": "examplemod-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 92198406,
+            "size": 92202213,
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/forgemods/required/examplemod-1.0.0.jar",
-            "MD5": "5f03cc1e6aa9258035342cadcbe047e4"
+            "MD5": "ff75500d795a10c115f6110be18bceb8"
           }
         },
         {
