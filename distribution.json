@@ -15016,6 +15016,204 @@
           }
         },
         {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/assets/xd.mp4",
+          "name": "config/fancymenu/assets/xd.mp4",
+          "type": "File",
+          "artifact": {
+            "size": 2537405763,
+            "path": "config/fancymenu/assets/xd.mp4",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/assets/xd.mp4",
+            "MD5": "2185d1fdf1f1abcc4be2fbec3707190b"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/customizablemenus.txt",
+          "name": "config/fancymenu/customizablemenus.txt",
+          "type": "File",
+          "artifact": {
+            "size": 149,
+            "path": "config/fancymenu/customizablemenus.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/customizablemenus.txt",
+            "MD5": "39258e860af82448f75579dfa8077eb6"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/customization/pst.txt",
+          "name": "config/fancymenu/customization/pst.txt",
+          "type": "File",
+          "artifact": {
+            "size": 61415,
+            "path": "config/fancymenu/customization/pst.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/customization/pst.txt",
+            "MD5": "6009356a9370f61c2082d04bb4846b5a"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/custom_gui_screens.txt",
+          "name": "config/fancymenu/custom_gui_screens.txt",
+          "type": "File",
+          "artifact": {
+            "size": 51,
+            "path": "config/fancymenu/custom_gui_screens.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/custom_gui_screens.txt",
+            "MD5": "106e52948415f0879c53304f50783b28"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+          "name": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+          "type": "File",
+          "artifact": {
+            "size": 198,
+            "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+            "MD5": "43a5ab1a30249caf7dafc2f7ad4b0ed9"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/legacy_checklist.txt",
+          "name": "config/fancymenu/legacy_checklist.txt",
+          "type": "File",
+          "artifact": {
+            "size": 42,
+            "path": "config/fancymenu/legacy_checklist.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/legacy_checklist.txt",
+            "MD5": "bc03e01c4f1bf1e24e9b86591baa512b"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/options.txt",
+          "name": "config/fancymenu/options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 4723,
+            "path": "config/fancymenu/options.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/options.txt",
+            "MD5": "296494aac7aaa996fe1f405025b0513b"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/ui_themes/cherry_blossom.json",
+          "name": "config/fancymenu/ui_themes/cherry_blossom.json",
+          "type": "File",
+          "artifact": {
+            "size": 9349,
+            "path": "config/fancymenu/ui_themes/cherry_blossom.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/ui_themes/cherry_blossom.json",
+            "MD5": "90e358ee1c6bbd1d17bbcdad0a504f3d"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/ui_themes/cozy_campfire.json",
+          "name": "config/fancymenu/ui_themes/cozy_campfire.json",
+          "type": "File",
+          "artifact": {
+            "size": 9347,
+            "path": "config/fancymenu/ui_themes/cozy_campfire.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/ui_themes/cozy_campfire.json",
+            "MD5": "02b0cd78a482dbd7ec793e123f4c007b"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/ui_themes/dark.json",
+          "name": "config/fancymenu/ui_themes/dark.json",
+          "type": "File",
+          "artifact": {
+            "size": 9329,
+            "path": "config/fancymenu/ui_themes/dark.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/ui_themes/dark.json",
+            "MD5": "3fbee9769009cb3e1b4c52291a3f56e6"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/ui_themes/dark_high_contrast.json",
+          "name": "config/fancymenu/ui_themes/dark_high_contrast.json",
+          "type": "File",
+          "artifact": {
+            "size": 9359,
+            "path": "config/fancymenu/ui_themes/dark_high_contrast.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/ui_themes/dark_high_contrast.json",
+            "MD5": "4b532a7a5c5ecd839e55a3c083c8bca3"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/ui_themes/light.json",
+          "name": "config/fancymenu/ui_themes/light.json",
+          "type": "File",
+          "artifact": {
+            "size": 9331,
+            "path": "config/fancymenu/ui_themes/light.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/ui_themes/light.json",
+            "MD5": "f3980d6eed1064c36d794d7b1030fd06"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/ui_themes/light_high_contrast.json",
+          "name": "config/fancymenu/ui_themes/light_high_contrast.json",
+          "type": "File",
+          "artifact": {
+            "size": 9361,
+            "path": "config/fancymenu/ui_themes/light_high_contrast.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/ui_themes/light_high_contrast.json",
+            "MD5": "700ff9cd0e95ac2234e0494af729226a"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/ui_themes/pumpkin_soup.json",
+          "name": "config/fancymenu/ui_themes/pumpkin_soup.json",
+          "type": "File",
+          "artifact": {
+            "size": 9345,
+            "path": "config/fancymenu/ui_themes/pumpkin_soup.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/ui_themes/pumpkin_soup.json",
+            "MD5": "d322c4bde872420ddeb2eaa124d0f16a"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/ui_themes/purple_void.json",
+          "name": "config/fancymenu/ui_themes/purple_void.json",
+          "type": "File",
+          "artifact": {
+            "size": 9343,
+            "path": "config/fancymenu/ui_themes/purple_void.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/ui_themes/purple_void.json",
+            "MD5": "79df3b7ab7a74d55e3f5bb70cd996dea"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/ui_themes/spooky_season.json",
+          "name": "config/fancymenu/ui_themes/spooky_season.json",
+          "type": "File",
+          "artifact": {
+            "size": 9347,
+            "path": "config/fancymenu/ui_themes/spooky_season.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/ui_themes/spooky_season.json",
+            "MD5": "c45cc6e6bd9c4a296227e764dcf1e953"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/user_variables.db",
+          "name": "config/fancymenu/user_variables.db",
+          "type": "File",
+          "artifact": {
+            "size": 23,
+            "path": "config/fancymenu/user_variables.db",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/user_variables.db",
+            "MD5": "458e4f3f673e3fea22fb92bf76fcf912"
+          }
+        },
+        {
+          "id": "generated.file:EventoPST-1.20.1:config/fancymenu/video_element_controller_metas.json",
+          "name": "config/fancymenu/video_element_controller_metas.json",
+          "type": "File",
+          "artifact": {
+            "size": 130,
+            "path": "config/fancymenu/video_element_controller_metas.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/config/fancymenu/video_element_controller_metas.json",
+            "MD5": "290e1626b8ac548350a81b6480e5f58d"
+          }
+        },
+        {
           "id": "generated.file:EventoPST-1.20.1:config/farmersdelight-client.toml",
           "name": "config/farmersdelight-client.toml",
           "type": "File",
