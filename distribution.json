@@ -433,36 +433,6 @@
           }
         },
         {
-          "id": "generated.forgemod:Papita Peru Game:Axiom-6.0.5-for-MC1.20.1@jar",
-          "name": "Axiom-6.0.5-for-MC1.20.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 47163660,
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/forgemods/required/Axiom-6.0.5-for-MC1.20.1.jar",
-            "MD5": "1329f96cf60f2914947ad9ecc5a7cdb5"
-          }
-        },
-        {
-          "id": "generated.forgemod:Papita Peru Game:bbs-2.2-1.20.1@jar",
-          "name": "bbs-2.2-1.20.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 10498661,
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/forgemods/required/bbs-2.2-1.20.1.jar",
-            "MD5": "09aaedf1cbef626187f8a6c7ed2f7c7e"
-          }
-        },
-        {
-          "id": "generated.forgemod:Papita Peru Game:bbs-2.7-1.20.1@jar",
-          "name": "bbs-2.7-1.20.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 9218444,
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/forgemods/required/bbs-2.7-1.20.1.jar",
-            "MD5": "dddd1ba78e77c68d12377333f931d8de"
-          }
-        },
-        {
           "id": "generated.forgemod:Papita Peru Game:cfm-forge-1.20.1-7.0.0-pre36@jar",
           "name": "cfm-forge-1.20.1-7.0.0-pre36",
           "type": "ForgeMod",
