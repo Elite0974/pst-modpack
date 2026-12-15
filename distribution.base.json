@@ -3,11 +3,11 @@
   "rss": "",
   "servers": [
     {
-      "id": "EventoPST-1.20.1",
-      "name": "EventoPST (Minecraft 1.20.1)",
+      "id": "Papita Peru Game",
+      "name": "Papita Peru Game",
       "description": "EventoPST Running Minecraft 1.20.1 (Forge v47.4.18)",
       "icon": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/icons/eventopst.png",
-      "version": "1.0.5",
+      "version": "2.0.0",
       "address": "localhost:25565",
       "minecraftVersion": "1.20.1",
       "discord": {
