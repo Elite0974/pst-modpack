@@ -18139,6 +18139,17 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:mods/fabric-api-0.92.6+1.11.14+1.20.1.jar",
+          "name": "mods/fabric-api-0.92.6+1.11.14+1.20.1.jar",
+          "type": "File",
+          "artifact": {
+            "size": 3065813,
+            "path": "mods/fabric-api-0.92.6+1.11.14+1.20.1.jar",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/mods/fabric-api-0.92.6%2B1.11.14%2B1.20.1.jar",
+            "MD5": "2859d401e221e94acf0b48c5f7efa50b"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:resourcepacks/AltCPA1.3.zip",
           "name": "resourcepacks/AltCPA1.3.zip",
           "type": "File",
