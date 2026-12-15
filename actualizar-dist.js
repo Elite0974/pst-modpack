@@ -49,6 +49,19 @@ function walkFiles(currentDir, acc = []) {
   return acc;
 }
 
+function sanitizeServerObject(server) {
+  if (server && server.discord && typeof server.discord === "object") {
+    const values = Object.values(server.discord);
+    const hasPlaceholder = values.some(
+      (v) => typeof v === "string" && v.includes("<FILL IN")
+    );
+    if (hasPlaceholder) {
+      delete server.discord;
+    }
+  }
+  return server;
+}
+
 function createDefaultServerEntry(folderId, isFirst) {
   return {
     id: folderId,
@@ -70,16 +83,33 @@ async function syncServerModules(server) {
   const forgeModsDir = path.join(serverDir, "forgemods", "required");
   const filesRootDir = path.join(serverDir, "files");
 
-  // Limpia solo módulos generados previamente para este servidor
-  server.modules = (server.modules || []).filter(
-    (m) =>
-      typeof m.id === "string" &&
-      !m.id.startsWith(`generated.forgemod:${serverId}:`) &&
-      !m.id.startsWith(`generated.file:${serverId}:`)
-  );
+  // Limpia módulos generados previamente (tanto del serverId actual como residuales)
+  server.modules = (server.modules || []).filter((m) => {
+    if (!m || typeof m.id !== "string") return false;
+    if (
+      m.id.startsWith(`generated.forgemod:${serverId}:`) ||
+      m.id.startsWith(`generated.file:${serverId}:`)
+    ) {
+      return false;
+    }
+    if (
+      m.id.startsWith("generated.forgemod:") ||
+      m.id.startsWith("generated.file:")
+    ) {
+      const parts = m.id.split(":");
+      const modServerId = parts[1];
+      if (modServerId && !fs.existsSync(path.join(serversRootDir, modServerId))) {
+        return false;
+      }
+    }
+    return true;
+  });
 
   const forgeJars = fs.existsSync(forgeModsDir)
-    ? fs.readdirSync(forgeModsDir).filter((f) => f.toLowerCase().endsWith(".jar"))
+    ? fs
+        .readdirSync(forgeModsDir, { withFileTypes: true })
+        .filter((d) => d.isFile() && d.name.toLowerCase().endsWith(".jar"))
+        .map((d) => d.name)
     : [];
 
   for (const file of forgeJars) {
@@ -134,19 +164,24 @@ async function main() {
     dist.servers = [];
   }
 
-  // Detecta todas las carpetas dentro de servers/ (excluyendo ocultas)
   const detectedFolders = fs
     .readdirSync(serversRootDir, { withFileTypes: true })
     .filter((entry) => entry.isDirectory() && !entry.name.startsWith("."))
     .map((entry) => entry.name);
 
   if (detectedFolders.length === 0) {
-    console.error("Error: no se encontraron carpetas de instancias en:", serversRootDir);
+    console.error(
+      "Error: no se encontraron carpetas de instancias en:",
+      serversRootDir
+    );
     process.exit(1);
   }
 
-  // Mantiene solo las instancias cuya carpeta existe en servers/
-  const existingMap = new Map(dist.servers.map((s) => [s.id, s]));
+  const existingMap = new Map(
+    dist.servers
+      .filter((s) => s && typeof s.id === "string")
+      .map((s) => [s.id, sanitizeServerObject(s)])
+  );
   const finalServers = [];
 
   for (let i = 0; i < detectedFolders.length; i++) {
@@ -154,14 +189,15 @@ async function main() {
     if (existingMap.has(folderId)) {
       finalServers.push(existingMap.get(folderId));
     } else {
-      finalServers.push(createDefaultServerEntry(folderId, i === 0));
+      finalServers.push(
+        sanitizeServerObject(createDefaultServerEntry(folderId, i === 0))
+      );
       console.log(`Nueva instancia detectada automáticamente: ${folderId}`);
     }
   }
 
   dist.servers = finalServers;
 
-  // Asegura exactamente un mainServer
   const mainCount = dist.servers.filter((s) => s.mainServer === true).length;
   if (mainCount === 0) {
     dist.servers[0].mainServer = true;
