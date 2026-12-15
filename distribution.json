@@ -428,6 +428,16 @@
           ]
         },
         {
+          "id": "watermedia:watermedia_binaries:3.0.4@jar",
+          "name": "watermedia_binaries-3.0.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 152516392,
+            "MD5": "ef71e5cfe59d80966ab3b5b8825836e8",
+            "url": "https://github.com/Elite0974/pst-modpack/releases/download/mods-pesados/watermedia_binaries-3.0.4.jar"
+          }
+        },
+        {
           "id": "generated.forgemod:EventoPST-1.20.1:Axiom-6.0.5-for-MC1.20.1@jar",
           "name": "Axiom-6.0.5-for-MC1.20.1",
           "type": "ForgeMod",
@@ -825,16 +835,6 @@
             "size": 3481766,
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/forgemods/required/watermedia-3.0.4.jar",
             "MD5": "250b818a3d7381812b30346eaca220ca"
-          }
-        },
-        {
-          "id": "generated.forgemod:EventoPST-1.20.1:watermedia_binaries-3.0.4@jar",
-          "name": "watermedia_binaries-3.0.4",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 152516392,
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/forgemods/required/watermedia_binaries-3.0.4.jar",
-            "MD5": "ef71e5cfe59d80966ab3b5b8825836e8"
           }
         },
         {

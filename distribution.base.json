@@ -63,16 +63,6 @@
               },
               "subModules": []
             },
-            {
-  "id": "watermedia:watermedia_binaries:3.0.4@jar",
-  "name": "watermedia_binaries-3.0.4",
-  "type": "ForgeMod",
-  "artifact": {
-    "size": 152516392,
-    "MD5": "ef71e5cfe59d80966ab3b5b8825836e8",
-    "url": "https://github.com/Elite0974/pst-modpack/releases/download/mods-pesados/watermedia_binaries-3.0.4.jar"
-  }
-},
 
             {
               "id": "net.minecraftforge:mclanguage:1.20.1-47.4.18",
@@ -18562,7 +18552,19 @@
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/EventoPST-1.20.1/files/resourcepacks/TrailerPlayerAnimations_v0.6.zip",
             "MD5": "0295e5248642d47e3a97c97a25204278"
           }
-        }
+        },
+        {
+  "id": "watermedia:watermedia_binaries:3.0.4@jar",
+  "name": "watermedia_binaries-3.0.4",
+  "type": "ForgeMod",
+  "artifact": {
+    "size": 152516392,
+    "MD5": "ef71e5cfe59d80966ab3b5b8825836e8",
+    "url": "https://github.com/Elite0974/pst-modpack/releases/download/mods-pesados/watermedia_binaries-3.0.4.jar"
+  }
+}
+
+        
       ]
     }
   ]
