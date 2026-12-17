@@ -14971,6 +14971,28 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:config/fancymenu/assets/el_limpiador.ogg",
+          "name": "config/fancymenu/assets/el_limpiador.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 1120992,
+            "path": "config/fancymenu/assets/el_limpiador.ogg",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/assets/el_limpiador.ogg",
+            "MD5": "faa8ad9c739fbfcc0a65856271f5477e"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/fancymenu/assets/fonndo.mp4",
+          "name": "config/fancymenu/assets/fonndo.mp4",
+          "type": "File",
+          "artifact": {
+            "size": 103478595,
+            "path": "config/fancymenu/assets/fonndo.mp4",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/assets/fonndo.mp4",
+            "MD5": "eec3c0101ea72dfded73f408c3b8393c"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:config/fancymenu/assets/xd.mp4",
           "name": "config/fancymenu/assets/xd.mp4",
           "type": "File",
@@ -14997,10 +15019,10 @@
           "name": "config/fancymenu/customization/pst.txt",
           "type": "File",
           "artifact": {
-            "size": 61415,
+            "size": 61526,
             "path": "config/fancymenu/customization/pst.txt",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/customization/pst.txt",
-            "MD5": "6009356a9370f61c2082d04bb4846b5a"
+            "MD5": "af83e602a2fdb09ef033f4a39feb0a80"
           }
         },
         {
