@@ -14971,6 +14971,17 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:config/fancymenu/assets/concretar_el_ritual.ogg",
+          "name": "config/fancymenu/assets/concretar_el_ritual.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 911912,
+            "path": "config/fancymenu/assets/concretar_el_ritual.ogg",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/assets/concretar_el_ritual.ogg",
+            "MD5": "cfdb3a8e56c9c1e6834bac08f652cc0c"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:config/fancymenu/assets/el_limpiador.ogg",
           "name": "config/fancymenu/assets/el_limpiador.ogg",
           "type": "File",
@@ -14993,6 +15004,17 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:config/fancymenu/assets/icno.png",
+          "name": "config/fancymenu/assets/icno.png",
+          "type": "File",
+          "artifact": {
+            "size": 107566,
+            "path": "config/fancymenu/assets/icno.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/assets/icno.png",
+            "MD5": "94d24c71e990a63c14b163b13fdeba28"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:config/fancymenu/assets/xd.mp4",
           "name": "config/fancymenu/assets/xd.mp4",
           "type": "File",
@@ -15001,6 +15023,28 @@
             "path": "config/fancymenu/assets/xd.mp4",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/assets/xd.mp4",
             "MD5": "22d1e37ec3ef480082be7c989d8997b1"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/fancymenu/assets/zero_precion.ogg",
+          "name": "config/fancymenu/assets/zero_precion.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 791841,
+            "path": "config/fancymenu/assets/zero_precion.ogg",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/assets/zero_precion.ogg",
+            "MD5": "c11688d41d59ec2e84119028aa0c2438"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/fancymenu/audio_element_controller_metas.json",
+          "name": "config/fancymenu/audio_element_controller_metas.json",
+          "type": "File",
+          "artifact": {
+            "size": 109,
+            "path": "config/fancymenu/audio_element_controller_metas.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/audio_element_controller_metas.json",
+            "MD5": "3202df821bff7ec8c4b91dedd6c386fd"
           }
         },
         {
@@ -15019,10 +15063,10 @@
           "name": "config/fancymenu/customization/pst.txt",
           "type": "File",
           "artifact": {
-            "size": 61526,
+            "size": 63450,
             "path": "config/fancymenu/customization/pst.txt",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/customization/pst.txt",
-            "MD5": "af83e602a2fdb09ef033f4a39feb0a80"
+            "MD5": "99af1f42d4d6a6c196b77b596305cac8"
           }
         },
         {
@@ -15063,10 +15107,32 @@
           "name": "config/fancymenu/options.txt",
           "type": "File",
           "artifact": {
-            "size": 4723,
+            "size": 4724,
             "path": "config/fancymenu/options.txt",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/options.txt",
-            "MD5": "296494aac7aaa996fe1f405025b0513b"
+            "MD5": "a99c1aaec728287e2d97666f3f2395f3"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/fancymenu/profile.json",
+          "name": "config/fancymenu/profile.json",
+          "type": "File",
+          "artifact": {
+            "size": 149,
+            "path": "config/fancymenu/profile.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/profile.json",
+            "MD5": "6f98e58da6b8e676cfeace17867690bc"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/fancymenu/scheduler_instances.txt",
+          "name": "config/fancymenu/scheduler_instances.txt",
+          "type": "File",
+          "artifact": {
+            "size": 28,
+            "path": "config/fancymenu/scheduler_instances.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/scheduler_instances.txt",
+            "MD5": "b1038b1674d6016d8ea7ce1e8ce049ef"
           }
         },
         {
