@@ -1,7 +1,7 @@
 ##[general]
 
-I:default_gui_scale = '-1';
-B:force_fullscreen = 'false';
+I:default_gui_scale = '1';
+B:force_fullscreen = 'true';
 B:play_vanilla_menu_music = 'false';
 
 

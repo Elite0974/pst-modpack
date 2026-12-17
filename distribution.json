@@ -14861,6 +14861,17 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:config/drippyloadingscreen/options.txt",
+          "name": "config/drippyloadingscreen/options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 4626,
+            "path": "config/drippyloadingscreen/options.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/drippyloadingscreen/options.txt",
+            "MD5": "b8b5a4d2707d4351335b75975910f064"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:config/dynamic_fps.json",
           "name": "config/dynamic_fps.json",
           "type": "File",
@@ -15074,10 +15085,10 @@
           "name": "config/fancymenu/customization/pst.txt",
           "type": "File",
           "artifact": {
-            "size": 65440,
+            "size": 65439,
             "path": "config/fancymenu/customization/pst.txt",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/customization/pst.txt",
-            "MD5": "82b5f88ed1ede7cc0442783c67c52e24"
+            "MD5": "fabeed7d52ac88101c632c5ab66c4cb7"
           }
         },
         {
@@ -15085,10 +15096,10 @@
           "name": "config/fancymenu/customization/pst_loading.txt",
           "type": "File",
           "artifact": {
-            "size": 25045,
+            "size": 25044,
             "path": "config/fancymenu/customization/pst_loading.txt",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/customization/pst_loading.txt",
-            "MD5": "69f2fe8127f54ccfec8e91e09d56693a"
+            "MD5": "b93c5f509921f354450ffe110e6377b3"
           }
         },
         {
@@ -15129,10 +15140,10 @@
           "name": "config/fancymenu/options.txt",
           "type": "File",
           "artifact": {
-            "size": 4724,
+            "size": 4722,
             "path": "config/fancymenu/options.txt",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/options.txt",
-            "MD5": "a99c1aaec728287e2d97666f3f2395f3"
+            "MD5": "ef338fb62e253661f9acb88a2ded2dfa"
           }
         },
         {
@@ -18260,6 +18271,17 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:options.txt",
+          "name": "options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 5692,
+            "path": "options.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/options.txt",
+            "MD5": "d4145ec7094c254b3d05e6bd93d1d4e9"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:resourcepacks/AltCPA1.3.zip",
           "name": "resourcepacks/AltCPA1.3.zip",
           "type": "File",
@@ -18583,10 +18605,10 @@
           "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/optifine/cit/armor/diamond_chestplate.properties",
           "type": "File",
           "artifact": {
-            "size": 85,
+            "size": 79,
             "path": "resourcepacks/PST AWARDS TXT/assets/minecraft/optifine/cit/armor/diamond_chestplate.properties",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/assets/minecraft/optifine/cit/armor/diamond_chestplate.properties",
-            "MD5": "09ad887b0aeec3f60089671b674522e2"
+            "MD5": "763bd900acaa6cb3f425d1fc98d04fb2"
           }
         },
         {
@@ -18638,10 +18660,10 @@
           "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/sounds.json",
           "type": "File",
           "artifact": {
-            "size": 457,
+            "size": 432,
             "path": "resourcepacks/PST AWARDS TXT/assets/minecraft/sounds.json",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/assets/minecraft/sounds.json",
-            "MD5": "328104480aebe585e24aacfb6a6d350d"
+            "MD5": "20a9570fae6d8e890d3ce1797250779c"
           }
         },
         {
@@ -19100,10 +19122,10 @@
           "name": "resourcepacks/PST AWARDS TXT/pack.mcmeta",
           "type": "File",
           "artifact": {
-            "size": 86,
+            "size": 81,
             "path": "resourcepacks/PST AWARDS TXT/pack.mcmeta",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/pack.mcmeta",
-            "MD5": "8611215110d44ec627b0ed6f3ac4849c"
+            "MD5": "35322720414f60b87d3ad7aaa61ca9c2"
           }
         },
         {
