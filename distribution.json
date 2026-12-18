@@ -15008,10 +15008,10 @@
           "name": "config/fancymenu/assets/fonndo.mp4",
           "type": "File",
           "artifact": {
-            "size": 103478595,
+            "size": 15481134,
             "path": "config/fancymenu/assets/fonndo.mp4",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/assets/fonndo.mp4",
-            "MD5": "eec3c0101ea72dfded73f408c3b8393c"
+            "MD5": "788c7dee19640660657af4c2e5ff3b76"
           }
         },
         {
@@ -15034,17 +15034,6 @@
             "path": "config/fancymenu/assets/logo.png",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/assets/logo.png",
             "MD5": "9fe69266423d1db277b1ce78a74dfd1d"
-          }
-        },
-        {
-          "id": "generated.file:Papita Peru Game:config/fancymenu/assets/xd.mp4",
-          "name": "config/fancymenu/assets/xd.mp4",
-          "type": "File",
-          "artifact": {
-            "size": 2332135,
-            "path": "config/fancymenu/assets/xd.mp4",
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/assets/xd.mp4",
-            "MD5": "22d1e37ec3ef480082be7c989d8997b1"
           }
         },
         {
