@@ -47,7 +47,7 @@
                                 "type": "panel"
                             }
                         },
-                        "ratio": 0.20135528,
+                        "ratio": 0.2052275,
                         "second": {
                             "type": "splitter",
                             "dir": "h",
@@ -169,6 +169,10 @@
         "recent_data": {
             "films": [
                 {
+                    "id": "fondo",
+                    "time": 1797643696367
+                },
+                {
                     "id": "matagente_torre_paredes",
                     "time": 1795359680795
                 },
@@ -243,10 +247,6 @@
                 {
                     "id": "sanmiguel_puente",
                     "time": 1793729570056
-                },
-                {
-                    "id": "sanmiguel_intrucciones",
-                    "time": 1793702988415
                 }
             ],
             "models": [
@@ -320,7 +320,7 @@
         "language": "es_es",
         "click_sound": false,
         "trackpad_scrolling": true,
-        "fov": 70.00001,
+        "fov": 89.59695,
         "recent_colors": [16711680, 1375666176, 1914008582, -15371257, -13829872, -12517632, -65536, -33536, -1055773, -16777216, 2006227207, -16717825, -16711681, -16744449, -15157306, -15153553, -1447447, -1, -1088727809, -15051777, 454841855, -1843972202, 0, -12288, 16764928, -24064, -16711705],
         "taskbar_side": 0,
         "replay_sections_filter_migrated": true,
@@ -513,7 +513,7 @@
     "camera": {
         "orbit_gizmo_scale": 0.75,
         "angle_speed": 1.0,
-        "camera_mode": 1,
+        "camera_mode": 0,
         "horizontal_flight": false,
         "speed": 1.0,
         "player_follows_camera": false,

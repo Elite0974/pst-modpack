@@ -4950,6 +4950,28 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/chaleco/chaleco.bbs.json",
+          "name": "config/bbs/assets/models/chaleco/chaleco.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 2331,
+            "path": "config/bbs/assets/models/chaleco/chaleco.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/chaleco/chaleco.bbs.json",
+            "MD5": "3eb8c0ef5243cbadfcd41b46a0fb8bbe"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/chaleco/texture.png",
+          "name": "config/bbs/assets/models/chaleco/texture.png",
+          "type": "File",
+          "artifact": {
+            "size": 31206,
+            "path": "config/bbs/assets/models/chaleco/texture.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/chaleco/texture.png",
+            "MD5": "1ff4e7d7f6ce8faf66624eb84dd07246"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:config/bbs/assets/models/chalecoazul/chaleco_azul.bbs.json",
           "name": "config/bbs/assets/models/chalecoazul/chaleco_azul.bbs.json",
           "type": "File",
@@ -6791,10 +6813,10 @@
           "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/ReadMe.txt",
           "type": "File",
           "artifact": {
-            "size": 581,
+            "size": 578,
             "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/ReadMe.txt",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/ReadMe.txt",
-            "MD5": "759d4a75b57960199a6e9eba237099cb"
+            "MD5": "156cbcbd8f232854f0691bd72079a0a2"
           }
         },
         {
@@ -9068,10 +9090,10 @@
           "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/ПрочтиМеня.txt",
           "type": "File",
           "artifact": {
-            "size": 766,
+            "size": 763,
             "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/ПрочтиМеня.txt",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/%D0%9F%D1%80%D0%BE%D1%87%D1%82%D0%B8%D0%9C%D0%B5%D0%BD%D1%8F.txt",
-            "MD5": "d4c14973351949dda8e85c829b18631f"
+            "MD5": "d9e40b929f86165d5964d41c6cb6ca61"
           }
         },
         {
@@ -13321,6 +13343,17 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/player/steve/78f7ee9ee4e49df1ff79a6fe2b2579f04986f894.png",
+          "name": "config/bbs/assets/models/player/steve/78f7ee9ee4e49df1ff79a6fe2b2579f04986f894.png",
+          "type": "File",
+          "artifact": {
+            "size": 2641,
+            "path": "config/bbs/assets/models/player/steve/78f7ee9ee4e49df1ff79a6fe2b2579f04986f894.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/player/steve/78f7ee9ee4e49df1ff79a6fe2b2579f04986f894.png",
+            "MD5": "fbc3ea3843e062eb9f72b6cc59756bc5"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:config/bbs/assets/models/player/steve/adoquin.png",
           "name": "config/bbs/assets/models/player/steve/adoquin.png",
           "type": "File",
@@ -13340,6 +13373,17 @@
             "path": "config/bbs/assets/models/player/steve/ann.png",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/player/steve/ann.png",
             "MD5": "9d7df8745ac7a62aa7e591809c2e2942"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/player/steve/b7a631cdee32834b.png",
+          "name": "config/bbs/assets/models/player/steve/b7a631cdee32834b.png",
+          "type": "File",
+          "artifact": {
+            "size": 1608,
+            "path": "config/bbs/assets/models/player/steve/b7a631cdee32834b.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/player/steve/b7a631cdee32834b.png",
+            "MD5": "5f3e776d1c08d5f826cde0dc8b6acbc6"
           }
         },
         {
@@ -14498,6 +14542,17 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/textures/sangre.png",
+          "name": "config/bbs/assets/textures/sangre.png",
+          "type": "File",
+          "artifact": {
+            "size": 10101,
+            "path": "config/bbs/assets/textures/sangre.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/textures/sangre.png",
+            "MD5": "6ed2df0d62a384028740f1178b4c2600"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:config/bbs/assets/textures/sanmiguelplantilla.png",
           "name": "config/bbs/assets/textures/sanmiguelplantilla.png",
           "type": "File",
@@ -14645,10 +14700,10 @@
           "name": "config/bbs/settings/bbs.json",
           "type": "File",
           "artifact": {
-            "size": 17168,
+            "size": 17150,
             "path": "config/bbs/settings/bbs.json",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/settings/bbs.json",
-            "MD5": "9ffb5656c16fa84e8cef9f666353afbf"
+            "MD5": "5863338016de901bd3a45b4f05429917"
           }
         },
         {
@@ -14656,10 +14711,10 @@
           "name": "config/bbs/settings/categories.json",
           "type": "File",
           "artifact": {
-            "size": 400,
+            "size": 1345,
             "path": "config/bbs/settings/categories.json",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/settings/categories.json",
-            "MD5": "5d4fd399f218663abc9611a2bba0bd5b"
+            "MD5": "3ef2ab3de44e38c7c006e1192f95eaf2"
           }
         },
         {
@@ -15008,10 +15063,10 @@
           "name": "config/fancymenu/assets/fonndo.mp4",
           "type": "File",
           "artifact": {
-            "size": 15481134,
+            "size": 16647115,
             "path": "config/fancymenu/assets/fonndo.mp4",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/fancymenu/assets/fonndo.mp4",
-            "MD5": "788c7dee19640660657af4c2e5ff3b76"
+            "MD5": "28b66b40f42968a764a886c0043d6c90"
           }
         },
         {
