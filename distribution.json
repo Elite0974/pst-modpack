@@ -597,9 +597,9 @@
           "name": "examplemod-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 92750939,
+            "size": 93098541,
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/forgemods/required/examplemod-1.0.0.jar",
-            "MD5": "69e31b83476aeb6dbf35bfa98ac2dad1"
+            "MD5": "ca1c76a81cd6821134e3148c895010a0"
           }
         },
         {
@@ -750,16 +750,6 @@
             "size": 443978,
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/forgemods/required/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
             "MD5": "75807590ae2648ecdeb855705868ce59"
-          }
-        },
-        {
-          "id": "generated.forgemod:Papita Peru Game:sound-physics-remastered-forge-1.20.1-1.5.1@jar",
-          "name": "sound-physics-remastered-forge-1.20.1-1.5.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 206984,
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/forgemods/required/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
-            "MD5": "6e3efd49fceebe9026b8f831518e0048"
           }
         },
         {
@@ -15587,6 +15577,39 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/chiseled_red_sandstone.png",
+          "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/chiseled_red_sandstone.png",
+          "type": "File",
+          "artifact": {
+            "size": 960,
+            "path": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/chiseled_red_sandstone.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/assets/minecraft/textures/block/chiseled_red_sandstone.png",
+            "MD5": "74c7ca96dd3242e575de7bcffb86bfa1"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/cut_red_sandstone.png",
+          "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/cut_red_sandstone.png",
+          "type": "File",
+          "artifact": {
+            "size": 740,
+            "path": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/cut_red_sandstone.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/assets/minecraft/textures/block/cut_red_sandstone.png",
+            "MD5": "27ff6f1476a82eeed38c44440fc8efc0"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/gold_ore.png",
+          "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/gold_ore.png",
+          "type": "File",
+          "artifact": {
+            "size": 496,
+            "path": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/gold_ore.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/assets/minecraft/textures/block/gold_ore.png",
+            "MD5": "d4082b0ef92f2232acb09197cfc2f2c0"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/hay_block_side.png",
           "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/hay_block_side.png",
           "type": "File",
@@ -15675,14 +15698,47 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/red_sand.png",
+          "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/red_sand.png",
+          "type": "File",
+          "artifact": {
+            "size": 751,
+            "path": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/red_sand.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/assets/minecraft/textures/block/red_sand.png",
+            "MD5": "3f04356e54813e7f89b33d6eddf228c7"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/red_sandstone.png",
           "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/red_sandstone.png",
           "type": "File",
           "artifact": {
-            "size": 717,
+            "size": 751,
             "path": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/red_sandstone.png",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/assets/minecraft/textures/block/red_sandstone.png",
-            "MD5": "bfb2a66dee17edc8c8a5b427dde5b758"
+            "MD5": "3f04356e54813e7f89b33d6eddf228c7"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/red_sandstone_bottom.png",
+          "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/red_sandstone_bottom.png",
+          "type": "File",
+          "artifact": {
+            "size": 751,
+            "path": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/red_sandstone_bottom.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/assets/minecraft/textures/block/red_sandstone_bottom.png",
+            "MD5": "3f04356e54813e7f89b33d6eddf228c7"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/red_sandstone_top.png",
+          "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/red_sandstone_top.png",
+          "type": "File",
+          "artifact": {
+            "size": 751,
+            "path": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/red_sandstone_top.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/assets/minecraft/textures/block/red_sandstone_top.png",
+            "MD5": "3f04356e54813e7f89b33d6eddf228c7"
           }
         },
         {
@@ -16024,6 +16080,17 @@
             "path": "resourcepacks/PST AWARDS TXT/pack.png",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/pack.png",
             "MD5": "8c6aec5f7042ce1109f85b0c98de3d69"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:resourcepacks/PST AWARDS TXT/PST AWARDS TXT.zip",
+          "name": "resourcepacks/PST AWARDS TXT/PST AWARDS TXT.zip",
+          "type": "File",
+          "artifact": {
+            "size": 4570206,
+            "path": "resourcepacks/PST AWARDS TXT/PST AWARDS TXT.zip",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/PST%20AWARDS%20TXT.zip",
+            "MD5": "e148cf0acce1a1f028c4d2e885dfa0a7"
           }
         },
         {
