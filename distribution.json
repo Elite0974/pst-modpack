@@ -432,8 +432,6 @@
             "url": "https://github.com/Elite0974/pst-modpack/releases/download/mods-pesados/watermedia_binaries-3.0.4.jar"
           }
         },
-        
-
         {
           "id": "generated.forgemod:Papita Peru Game:cfm-forge-1.20.1-7.0.0-pre36@jar",
           "name": "cfm-forge-1.20.1-7.0.0-pre36",
@@ -599,9 +597,9 @@
           "name": "examplemod-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 92641625,
+            "size": 92750939,
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/forgemods/required/examplemod-1.0.0.jar",
-            "MD5": "0b1b16c00bc259d8edbc1c7ba4372f92"
+            "MD5": "69e31b83476aeb6dbf35bfa98ac2dad1"
           }
         },
         {
@@ -624,7 +622,6 @@
             "MD5": "d677b77abe1d0fffd341cce66daf69fa"
           }
         },
-        
         {
           "id": "generated.forgemod:Papita Peru Game:geckolib-forge-1.20.1-4.8.4@jar",
           "name": "geckolib-forge-1.20.1-4.8.4",
