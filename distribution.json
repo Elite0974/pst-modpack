@@ -432,7 +432,7 @@
             "url": "https://github.com/Elite0974/pst-modpack/releases/download/mods-pesados/watermedia_binaries-3.0.4.jar"
           }
         },
-                {
+        {
           "id": "generated.forgemod:Papita Peru Game:flashback-forge-0.11.0-forge@jar",
           "name": "flashback-forge-0.11.0-forge",
           "type": "ForgeMod",
