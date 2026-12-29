@@ -432,6 +432,17 @@
             "url": "https://github.com/Elite0974/pst-modpack/releases/download/mods-pesados/watermedia_binaries-3.0.4.jar"
           }
         },
+                {
+          "id": "generated.forgemod:Papita Peru Game:flashback-forge-0.11.0-forge@jar",
+          "name": "flashback-forge-0.11.0-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 116967113,
+            "MD5": "682910a33bdeaa65b41f36841c3c23f6",
+            "url": "https://github.com/Elite0974/pst-modpack/releases/download/mods-pesados/flashback-forge-0.11.0-forge.jar"
+          }
+        },
+
         {
           "id": "generated.forgemod:Papita Peru Game:cfm-forge-1.20.1-7.0.0-pre36@jar",
           "name": "cfm-forge-1.20.1-7.0.0-pre36",
@@ -597,9 +608,9 @@
           "name": "examplemod-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 92633035,
+            "size": 92641625,
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/forgemods/required/examplemod-1.0.0.jar",
-            "MD5": "4f2d82932692af3ec814ac9012c84eeb"
+            "MD5": "0b1b16c00bc259d8edbc1c7ba4372f92"
           }
         },
         {
@@ -620,6 +631,16 @@
             "size": 32863,
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/forgemods/required/farsight-1.20.1-5.8.jar",
             "MD5": "d677b77abe1d0fffd341cce66daf69fa"
+          }
+        },
+        {
+          "id": "generated.forgemod:Papita Peru Game:flashback-forge-0.11.0-forge@jar",
+          "name": "flashback-forge-0.11.0-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 116967113,
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/forgemods/required/flashback-forge-0.11.0-forge.jar",
+            "MD5": "682910a33bdeaa65b41f36841c3c23f6"
           }
         },
         {
@@ -15202,28 +15223,6 @@
           }
         },
         {
-          "id": "generated.file:Papita Peru Game:resourcepacks/AltCPA1.3.zip",
-          "name": "resourcepacks/AltCPA1.3.zip",
-          "type": "File",
-          "artifact": {
-            "size": 167742,
-            "path": "resourcepacks/AltCPA1.3.zip",
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/AltCPA1.3.zip",
-            "MD5": "4cc01cda9da89fceb7608f26d0186753"
-          }
-        },
-        {
-          "id": "generated.file:Papita Peru Game:resourcepacks/Mugget's Clearer Water v1.4.0.zip",
-          "name": "resourcepacks/Mugget's Clearer Water v1.4.0.zip",
-          "type": "File",
-          "artifact": {
-            "size": 22610,
-            "path": "resourcepacks/Mugget's Clearer Water v1.4.0.zip",
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/Mugget's%20Clearer%20Water%20v1.4.0.zip",
-            "MD5": "89bb6f40b3adeb23161994854aff2dcc"
-          }
-        },
-        {
           "id": "generated.file:Papita Peru Game:resourcepacks/PST AWARDS TXT/assets/minecraft/models/block/bed.jem",
           "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/models/block/bed.jem",
           "type": "File",
@@ -15789,10 +15788,10 @@
           "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/water_overlay.png",
           "type": "File",
           "artifact": {
-            "size": 210,
+            "size": 121,
             "path": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/water_overlay.png",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/assets/minecraft/textures/block/water_overlay.png",
-            "MD5": "48008d2d6c80aa59be1e060882587788"
+            "MD5": "a93f1b24fdfb863909223d0ed65a112d"
           }
         },
         {
@@ -15800,10 +15799,10 @@
           "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/water_still.png",
           "type": "File",
           "artifact": {
-            "size": 1701,
+            "size": 409,
             "path": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/block/water_still.png",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/assets/minecraft/textures/block/water_still.png",
-            "MD5": "29c22a8a9f2230f9ffb032ea1f12b2e4"
+            "MD5": "147dc237b28670a64a78677fd77c9ce6"
           }
         },
         {
@@ -15833,21 +15832,10 @@
           "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/gui/icons.png",
           "type": "File",
           "artifact": {
-            "size": 15130,
+            "size": 15128,
             "path": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/gui/icons.png",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/assets/minecraft/textures/gui/icons.png",
-            "MD5": "a606acc595f465d67c06f240329ca854"
-          }
-        },
-        {
-          "id": "generated.file:Papita Peru Game:resourcepacks/PST AWARDS TXT/assets/minecraft/textures/gui/slider.png",
-          "name": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/gui/slider.png",
-          "type": "File",
-          "artifact": {
-            "size": 19798,
-            "path": "resourcepacks/PST AWARDS TXT/assets/minecraft/textures/gui/slider.png",
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/assets/minecraft/textures/gui/slider.png",
-            "MD5": "85e26323f962d6d254dfef278a42ba83"
+            "MD5": "fbb217dd2fc75543be2ff7316e248e35"
           }
         },
         {
@@ -16060,28 +16048,6 @@
           }
         },
         {
-          "id": "generated.file:Papita Peru Game:resourcepacks/PST AWARDS TXT/pst.zip",
-          "name": "resourcepacks/PST AWARDS TXT/pst.zip",
-          "type": "File",
-          "artifact": {
-            "size": 4525475,
-            "path": "resourcepacks/PST AWARDS TXT/pst.zip",
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/PST%20AWARDS%20TXT/pst.zip",
-            "MD5": "8b9c4ccf8769d1311edf64e1438c3915"
-          }
-        },
-        {
-          "id": "generated.file:Papita Peru Game:resourcepacks/Roundista 128x R32.zip",
-          "name": "resourcepacks/Roundista 128x R32.zip",
-          "type": "File",
-          "artifact": {
-            "size": 12511089,
-            "path": "resourcepacks/Roundista 128x R32.zip",
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/Roundista%20128x%20R32.zip",
-            "MD5": "c0a200b884469ebba62b43916ae3ac16"
-          }
-        },
-        {
           "id": "generated.file:Papita Peru Game:resourcepacks/SodiumTranslations.zip",
           "name": "resourcepacks/SodiumTranslations.zip",
           "type": "File",
@@ -16090,28 +16056,6 @@
             "path": "resourcepacks/SodiumTranslations.zip",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/SodiumTranslations.zip",
             "MD5": "f65da73d65b265bd5bb7c1b081efaa0b"
-          }
-        },
-        {
-          "id": "generated.file:Papita Peru Game:resourcepacks/Squid AG Games 2 TXT PACK.zip",
-          "name": "resourcepacks/Squid AG Games 2 TXT PACK.zip",
-          "type": "File",
-          "artifact": {
-            "size": 74258957,
-            "path": "resourcepacks/Squid AG Games 2 TXT PACK.zip",
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/Squid%20AG%20Games%202%20TXT%20PACK.zip",
-            "MD5": "a7636e53f22a896f98b30eef8fe59035"
-          }
-        },
-        {
-          "id": "generated.file:Papita Peru Game:resourcepacks/TrailerPlayerAnimations_v0.6.zip",
-          "name": "resourcepacks/TrailerPlayerAnimations_v0.6.zip",
-          "type": "File",
-          "artifact": {
-            "size": 98636,
-            "path": "resourcepacks/TrailerPlayerAnimations_v0.6.zip",
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/resourcepacks/TrailerPlayerAnimations_v0.6.zip",
-            "MD5": "0295e5248642d47e3a97c97a25204278"
           }
         }
       ]
