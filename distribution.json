@@ -633,16 +633,7 @@
             "MD5": "d677b77abe1d0fffd341cce66daf69fa"
           }
         },
-        {
-          "id": "generated.forgemod:Papita Peru Game:flashback-forge-0.11.0-forge@jar",
-          "name": "flashback-forge-0.11.0-forge",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 116967113,
-            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/forgemods/required/flashback-forge-0.11.0-forge.jar",
-            "MD5": "682910a33bdeaa65b41f36841c3c23f6"
-          }
-        },
+        
         {
           "id": "generated.forgemod:Papita Peru Game:geckolib-forge-1.20.1-4.8.4@jar",
           "name": "geckolib-forge-1.20.1-4.8.4",
