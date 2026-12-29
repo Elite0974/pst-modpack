@@ -597,9 +597,9 @@
           "name": "examplemod-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 93098541,
+            "size": 93301102,
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/forgemods/required/examplemod-1.0.0.jar",
-            "MD5": "ca1c76a81cd6821134e3148c895010a0"
+            "MD5": "d5dcca7916a7f42090e61146e1d98699"
           }
         },
         {
