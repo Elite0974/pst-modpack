@@ -6,7 +6,52 @@
     "procedural": true,
     "on_cpu": true,
     "disabledBones": [],
-    "welds": [],
+    "welds": [
+        {
+            "source_bone": "left_arm",
+            "source_face": "bottom",
+            "target_bone": "low_left_arm",
+            "target_face": "top",
+            "max_angle": 120.0,
+            "seam_falloff": 0.35,
+            "parent_share": 0.5,
+            "twist": false,
+            "smooth": false
+        },
+        {
+            "source_bone": "right_arm",
+            "source_face": "bottom",
+            "target_bone": "low_right_arm",
+            "target_face": "top",
+            "max_angle": 120.0,
+            "seam_falloff": 0.35,
+            "parent_share": 0.5,
+            "twist": false,
+            "smooth": false
+        },
+        {
+            "source_bone": "left_leg",
+            "source_face": "bottom",
+            "target_bone": "low_left_leg",
+            "target_face": "top",
+            "max_angle": 120.0,
+            "seam_falloff": 0.35,
+            "parent_share": 0.5,
+            "twist": false,
+            "smooth": false
+        },
+        {
+            "source_bone": "right_leg",
+            "source_face": "bottom",
+            "target_bone": "low_leg_right",
+            "target_face": "top",
+            "max_angle": 120.0,
+            "seam_falloff": 0.35,
+            "parent_share": 0.5,
+            "twist": false,
+            "smooth": false
+        }
+    ],
     "procedural_bones": {
         "head": "head",
         "right_arm": "",

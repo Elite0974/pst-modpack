@@ -1486,6 +1486,17 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/audio/fly_moon.ogg",
+          "name": "config/bbs/assets/audio/fly_moon.ogg",
+          "type": "File",
+          "artifact": {
+            "size": 2045130,
+            "path": "config/bbs/assets/audio/fly_moon.ogg",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/audio/fly_moon.ogg",
+            "MD5": "96b8444e1705ab7aa305336e02326408"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:config/bbs/assets/audio/Gears-sounds.ogg",
           "name": "config/bbs/assets/audio/Gears-sounds.ogg",
           "type": "File",
@@ -4823,10 +4834,10 @@
           "name": "config/bbs/assets/models/cena/jefe/config.json",
           "type": "File",
           "artifact": {
-            "size": 517,
+            "size": 1841,
             "path": "config/bbs/assets/models/cena/jefe/config.json",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/cena/jefe/config.json",
-            "MD5": "1a915111e00acad5201351ed2f112995"
+            "MD5": "1c1b139224302e534a11378d5b4c14ce"
           }
         },
         {
@@ -4834,10 +4845,10 @@
           "name": "config/bbs/assets/models/cena/jefe/jefe papita god.bbs.json",
           "type": "File",
           "artifact": {
-            "size": 17499,
+            "size": 18041,
             "path": "config/bbs/assets/models/cena/jefe/jefe papita god.bbs.json",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/cena/jefe/jefe%20papita%20god.bbs.json",
-            "MD5": "11781507906794553603059053d11412"
+            "MD5": "4f7cc25d43bddd4f569f4fddb4eb9a6e"
           }
         },
         {
@@ -4860,6 +4871,17 @@
             "path": "config/bbs/assets/models/cena/lomo/lomo.png",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/cena/lomo/lomo.png",
             "MD5": "4b18b34a91f3e8adf56222dd6590330e"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/cena/lomo/lomosaltado.bbs.json",
+          "name": "config/bbs/assets/models/cena/lomo/lomosaltado.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 10935,
+            "path": "config/bbs/assets/models/cena/lomo/lomosaltado.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/cena/lomo/lomosaltado.bbs.json",
+            "MD5": "88d7b09250431762f522b2364fa11a1e"
           }
         },
         {
@@ -5707,6 +5729,1040 @@
             "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Pistols/USP/USP.png",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Pistols/USP/USP.png",
             "MD5": "4bf4e87cdb7e95039165875a685188f8"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AH94/abakan.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AH94/abakan.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 56675,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AH94/abakan.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AH94/abakan.bbs.json",
+            "MD5": "ee82590c45bbca319348f327430f0b0c"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AH94/abakan.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AH94/abakan.png",
+          "type": "File",
+          "artifact": {
+            "size": 5410,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AH94/abakan.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AH94/abakan.png",
+            "MD5": "27bc44ff4fda4ba3ce167bd7367b3d97"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AH94Mod/ah94.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AH94Mod/ah94.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 84662,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AH94Mod/ah94.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AH94Mod/ah94.bbs.json",
+            "MD5": "d6ad7631fb7f031da02890247a322139"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AH94Mod/ah94.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AH94Mod/ah94.png",
+          "type": "File",
+          "artifact": {
+            "size": 10726,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AH94Mod/ah94.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AH94Mod/ah94.png",
+            "MD5": "da741551af00d6497145866173b3ca39"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AK12/ak12.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AK12/ak12.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 84413,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AK12/ak12.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AK12/ak12.bbs.json",
+            "MD5": "06e3dc51f2fd710513eaf8b33076bfce"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AK12/ak12.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AK12/ak12.png",
+          "type": "File",
+          "artifact": {
+            "size": 12673,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AK12/ak12.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AK12/ak12.png",
+            "MD5": "cd4a14e4667bfa80b922db5b8ed24311"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ak47/ak47.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ak47/ak47.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 189096,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ak47/ak47.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Ak47/ak47.bbs.json",
+            "MD5": "269347899c856bbdd2c5dcf999c698e9"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ak47/ak47.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ak47/ak47.png",
+          "type": "File",
+          "artifact": {
+            "size": 26025,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ak47/ak47.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Ak47/ak47.png",
+            "MD5": "9fd414b7f980800490552b182aafd600"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ak74Mod/ak74.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ak74Mod/ak74.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 95370,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ak74Mod/ak74.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Ak74Mod/ak74.bbs.json",
+            "MD5": "1b205e964552a240296cc6d58b464408"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ak74Mod/ak74.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ak74Mod/ak74.png",
+          "type": "File",
+          "artifact": {
+            "size": 17500,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ak74Mod/ak74.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Ak74Mod/ak74.png",
+            "MD5": "07d6a53d6e88555e41dfdcd41dc208fb"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AKM/akm.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AKM/akm.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 84669,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AKM/akm.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AKM/akm.bbs.json",
+            "MD5": "ef9c420a6da896a0867bbfb56c54dbd2"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AKM/akm.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AKM/akm.png",
+          "type": "File",
+          "artifact": {
+            "size": 7685,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AKM/akm.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AKM/akm.png",
+            "MD5": "9bc1ff953aa1c6bcd4310650d37ccc30"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AkMod/ak47.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AkMod/ak47.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 90547,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AkMod/ak47.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AkMod/ak47.bbs.json",
+            "MD5": "d4c20f3b671449ab01ac4caf3490d273"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AkMod/ak47.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AkMod/ak47.png",
+          "type": "File",
+          "artifact": {
+            "size": 16505,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AkMod/ak47.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AkMod/ak47.png",
+            "MD5": "2240c87d0ab8707e6f806d728411ba26"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AKSu/aksu.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AKSu/aksu.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 115030,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AKSu/aksu.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AKSu/aksu.bbs.json",
+            "MD5": "bd2196ce03b34559fe0eca2f70f13eb2"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AKSu/aksu.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AKSu/aksu.png",
+          "type": "File",
+          "artifact": {
+            "size": 8637,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AKSu/aksu.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AKSu/aksu.png",
+            "MD5": "28cb8a9b6759a1df6feb2948bf6941f0"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ar57/ar57.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ar57/ar57.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 82639,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ar57/ar57.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Ar57/ar57.bbs.json",
+            "MD5": "d846a6de8a1f04e10ec5f1b0e3cd8ea8"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ar57/ar57.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ar57/ar57.png",
+          "type": "File",
+          "artifact": {
+            "size": 21384,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ar57/ar57.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Ar57/ar57.png",
+            "MD5": "14de42242d6fa1f091fbb8163663f7f8"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ar57Mod/ar57mod.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ar57Mod/ar57mod.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 140879,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ar57Mod/ar57mod.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Ar57Mod/ar57mod.bbs.json",
+            "MD5": "5a9060441962b7469f5f80c23e8641ca"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ar57Mod/ar57mod.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ar57Mod/ar57mod.png",
+          "type": "File",
+          "artifact": {
+            "size": 21384,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ar57Mod/ar57mod.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Ar57Mod/ar57mod.png",
+            "MD5": "14de42242d6fa1f091fbb8163663f7f8"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/As_Val/as_val.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/As_Val/as_val.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 35552,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/As_Val/as_val.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/As_Val/as_val.bbs.json",
+            "MD5": "8f8f31980c5327b3aa6a52f1a39cc96a"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/As_Val/as_val.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/As_Val/as_val.png",
+          "type": "File",
+          "artifact": {
+            "size": 6000,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/As_Val/as_val.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/As_Val/as_val.png",
+            "MD5": "506fe778aba344ec8c0f74570a56bf08"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AugA1/AugA1.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AugA1/AugA1.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 62192,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AugA1/AugA1.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AugA1/AugA1.bbs.json",
+            "MD5": "66b68d6836d68d3364312d3bb0e7caa9"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AugA1/AugA1.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AugA1/AugA1.png",
+          "type": "File",
+          "artifact": {
+            "size": 11058,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AugA1/AugA1.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AugA1/AugA1.png",
+            "MD5": "c6d3c9c0832d91db1c7c2b1b61b60baa"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AugA3/AugA3.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AugA3/AugA3.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 69658,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AugA3/AugA3.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AugA3/AugA3.bbs.json",
+            "MD5": "1e15a9c45cf6accd1ac3304ada97c71c"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AugA3/AugA3.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AugA3/AugA3.png",
+          "type": "File",
+          "artifact": {
+            "size": 13108,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/AugA3/AugA3.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/AugA3/AugA3.png",
+            "MD5": "d95018ce2232edb381b0008d3b842085"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Bullet(Rifle)/bullet.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Bullet(Rifle)/bullet.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 90955,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Bullet(Rifle)/bullet.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Bullet(Rifle)/bullet.bbs.json",
+            "MD5": "94b7a947124f0954a3e717eae427cd3a"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Bullet(Rifle)/bullet.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Bullet(Rifle)/bullet.png",
+          "type": "File",
+          "artifact": {
+            "size": 11245,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Bullet(Rifle)/bullet.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Bullet(Rifle)/bullet.png",
+            "MD5": "4cbff7234508d944f92497762a9dbdf3"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/FN2000/fn2000.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/FN2000/fn2000.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 65714,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/FN2000/fn2000.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/FN2000/fn2000.bbs.json",
+            "MD5": "e28ef127b2dc4eb6ce524b4ed09f0b1f"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/FN2000/fn2000.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/FN2000/fn2000.png",
+          "type": "File",
+          "artifact": {
+            "size": 10527,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/FN2000/fn2000.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/FN2000/fn2000.png",
+            "MD5": "0771376b9bcc4ad52efce17fd2a4fd60"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G3/g3.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G3/g3.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 65136,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G3/g3.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/G3/g3.bbs.json",
+            "MD5": "d31f615046caef720d2a3ca0655586a9"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G3/g3.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G3/g3.png",
+          "type": "File",
+          "artifact": {
+            "size": 21658,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G3/g3.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/G3/g3.png",
+            "MD5": "32f594d23a8363f61366e7f50593ae9f"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G36C/g36c.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G36C/g36c.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 64428,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G36C/g36c.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/G36C/g36c.bbs.json",
+            "MD5": "f386be7fec8d24663c00ec20a0f0d53f"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G36C/g36c.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G36C/g36c.png",
+          "type": "File",
+          "artifact": {
+            "size": 7961,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G36C/g36c.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/G36C/g36c.png",
+            "MD5": "019ac6aba560f3349646d4ad56afb99a"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G36K/g36k.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G36K/g36k.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 69311,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G36K/g36k.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/G36K/g36k.bbs.json",
+            "MD5": "0dd3c3bb3a75ba1af0f5568f2320354e"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G36K/g36k.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G36K/g36k.png",
+          "type": "File",
+          "artifact": {
+            "size": 9911,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G36K/g36k.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/G36K/g36k.png",
+            "MD5": "bfa7195c488840d46badcbfb5c41b3f8"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G41/g41.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G41/g41.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 80037,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G41/g41.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/G41/g41.bbs.json",
+            "MD5": "35a026c583e8d1a2b67e419e9212ca6b"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G41/g41.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G41/g41.png",
+          "type": "File",
+          "artifact": {
+            "size": 22955,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/G41/g41.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/G41/g41.png",
+            "MD5": "9dc1a782d3926868181c9a3d7baebb3e"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Groza/Groza.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Groza/Groza.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 57709,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Groza/Groza.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Groza/Groza.bbs.json",
+            "MD5": "b561e15e87cadf7d4855a653d11ebfd1"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Groza/Groza.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Groza/Groza.png",
+          "type": "File",
+          "artifact": {
+            "size": 5720,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Groza/Groza.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Groza/Groza.png",
+            "MD5": "87153f03633321a8cf3014bbe9e43dea"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Hk416/hk416.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Hk416/hk416.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 83825,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Hk416/hk416.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Hk416/hk416.bbs.json",
+            "MD5": "3694fd19c009af300d9c5fbf101590e7"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Hk416/hk416.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Hk416/hk416.png",
+          "type": "File",
+          "artifact": {
+            "size": 24179,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Hk416/hk416.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Hk416/hk416.png",
+            "MD5": "9f18bc75abf0cfdde9c0a6e8f50d93f1"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Hk_G3/hk_g3.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Hk_G3/hk_g3.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 226395,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Hk_G3/hk_g3.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Hk_G3/hk_g3.bbs.json",
+            "MD5": "6fa78bce9ac9eca8c32266ce635a15a7"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Hk_G3/hk_g3.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Hk_G3/hk_g3.png",
+          "type": "File",
+          "artifact": {
+            "size": 31875,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Hk_G3/hk_g3.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Hk_G3/hk_g3.png",
+            "MD5": "d2eebc535513c20c41b59d9071740efc"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/LR300/LR300.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/LR300/LR300.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 79601,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/LR300/LR300.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/LR300/LR300.bbs.json",
+            "MD5": "4fb543537e7fd89ce0f8685d46fc4976"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/LR300/LR300.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/LR300/LR300.png",
+          "type": "File",
+          "artifact": {
+            "size": 10870,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/LR300/LR300.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/LR300/LR300.png",
+            "MD5": "6562b73b637b0448aa13635c576448cd"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A1/m16a1.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A1/m16a1.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 88993,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A1/m16a1.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M16A1/m16a1.bbs.json",
+            "MD5": "aebf09fce6246c6dbaddebf9516fb52a"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A1/m16a1.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A1/m16a1.png",
+          "type": "File",
+          "artifact": {
+            "size": 26252,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A1/m16a1.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M16A1/m16a1.png",
+            "MD5": "529878fc81b8ca33207b14165c26e749"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A1(TACZ)/m16a1.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A1(TACZ)/m16a1.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 208457,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A1(TACZ)/m16a1.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M16A1(TACZ)/m16a1.bbs.json",
+            "MD5": "35b3a6772cfe20ac6242029f6c11c146"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A1(TACZ)/m16a1.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A1(TACZ)/m16a1.png",
+          "type": "File",
+          "artifact": {
+            "size": 17578,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A1(TACZ)/m16a1.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M16A1(TACZ)/m16a1.png",
+            "MD5": "29e90a88f1d7715bcd99636767a8c114"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A4(TACZ)/m16a4.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A4(TACZ)/m16a4.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 332383,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A4(TACZ)/m16a4.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M16A4(TACZ)/m16a4.bbs.json",
+            "MD5": "0f20b05385fa54c1868e35f9c283398b"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A4(TACZ)/m16a4.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A4(TACZ)/m16a4.png",
+          "type": "File",
+          "artifact": {
+            "size": 31638,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M16A4(TACZ)/m16a4.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M16A4(TACZ)/m16a4.png",
+            "MD5": "9803c7880b0383ac2a4e869b11d746fb"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1/m4a1.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1/m4a1.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 88060,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1/m4a1.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M4A1/m4a1.bbs.json",
+            "MD5": "896e772a6a8d3e93383761cfd463dda7"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1/m4a1.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1/m4a1.png",
+          "type": "File",
+          "artifact": {
+            "size": 21490,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1/m4a1.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M4A1/m4a1.png",
+            "MD5": "994818bf960e973f121f41358485427c"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1(TACZ)/m4a1.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1(TACZ)/m4a1.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 322823,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1(TACZ)/m4a1.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M4A1(TACZ)/m4a1.bbs.json",
+            "MD5": "67ff8ccda5f5affc3f2455026ac3aeca"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1(TACZ)/m4a1.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1(TACZ)/m4a1.png",
+          "type": "File",
+          "artifact": {
+            "size": 26710,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1(TACZ)/m4a1.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M4A1(TACZ)/m4a1.png",
+            "MD5": "92007668a9d21414571c4e9fa6c8bb36"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1_modV1/m4a1mod1.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1_modV1/m4a1mod1.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 116621,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1_modV1/m4a1mod1.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M4A1_modV1/m4a1mod1.bbs.json",
+            "MD5": "9c2af6dacdb811534c1ce0a7b21d0a37"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1_modV1/m4a1mod1.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1_modV1/m4a1mod1.png",
+          "type": "File",
+          "artifact": {
+            "size": 25184,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1_modV1/m4a1mod1.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M4A1_modV1/m4a1mod1.png",
+            "MD5": "a79e10d94c989b745a04df9b618970bc"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1_New/m4a1_new.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1_New/m4a1_new.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 81774,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1_New/m4a1_new.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M4A1_New/m4a1_new.bbs.json",
+            "MD5": "7327dbb7e09d47bac502005bdb3ed5da"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1_New/m4a1_new.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1_New/m4a1_new.png",
+          "type": "File",
+          "artifact": {
+            "size": 10924,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4A1_New/m4a1_new.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M4A1_New/m4a1_new.png",
+            "MD5": "34664b309ae7f51401f2bc0c27a75124"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4SopModii/m4sopmodii.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4SopModii/m4sopmodii.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 87691,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4SopModii/m4sopmodii.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M4SopModii/m4sopmodii.bbs.json",
+            "MD5": "cdffdc1ce8074446faacbc65d6821af9"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4SopModii/m4sopmodii.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4SopModii/m4sopmodii.png",
+          "type": "File",
+          "artifact": {
+            "size": 22950,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/M4SopModii/m4sopmodii.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/M4SopModii/m4sopmodii.png",
+            "MD5": "f1738b1222a119afe1b3aa2827006fa0"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ro635/ro635.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ro635/ro635.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 94517,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ro635/ro635.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Ro635/ro635.bbs.json",
+            "MD5": "70f725bf320daca561cd348007cb1ec3"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ro635/ro635.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ro635/ro635.png",
+          "type": "File",
+          "artifact": {
+            "size": 13380,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Ro635/ro635.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Ro635/ro635.png",
+            "MD5": "4f65f4c90e26e0273a42e74678d947a2"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/ScarH/scar_h.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/ScarH/scar_h.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 231140,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/ScarH/scar_h.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/ScarH/scar_h.bbs.json",
+            "MD5": "8faf14f903bb7bfb0a4334eec3f1b202"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/ScarH/scar_h.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/ScarH/scar_h.png",
+          "type": "File",
+          "artifact": {
+            "size": 21701,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/ScarH/scar_h.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/ScarH/scar_h.png",
+            "MD5": "14c451a370763bea6b6ba84aa1fa94e8"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/ScarL/scarl.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/ScarL/scarl.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 60831,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/ScarL/scarl.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/ScarL/scarl.bbs.json",
+            "MD5": "34a3e8ca65ed8133877951e135f8ef7e"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/ScarL/scarl.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/ScarL/scarl.png",
+          "type": "File",
+          "artifact": {
+            "size": 30477,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/ScarL/scarl.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/ScarL/scarl.png",
+            "MD5": "e4bfc4e5c44d55a3631875c8ec270c17"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/SIG550/SIG550.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/SIG550/SIG550.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 94506,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/SIG550/SIG550.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/SIG550/SIG550.bbs.json",
+            "MD5": "3652100fd74194b55abcac864f09e432"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/SIG550/SIG550.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/SIG550/SIG550.png",
+          "type": "File",
+          "artifact": {
+            "size": 10760,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/SIG550/SIG550.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/SIG550/SIG550.png",
+            "MD5": "1a4cbfa475cd067298b1d20ee606f9a1"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Star15/star15.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Star15/star15.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 85821,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Star15/star15.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Star15/star15.bbs.json",
+            "MD5": "885562597baee7cbdcc2f79cfc4a4030"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Star15/star15.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Star15/star15.png",
+          "type": "File",
+          "artifact": {
+            "size": 26546,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Star15/star15.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Star15/star15.png",
+            "MD5": "6920238dc70df849505987f7a0c9b047"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm29/xm29.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm29/xm29.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 68641,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm29/xm29.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Xm29/xm29.bbs.json",
+            "MD5": "0508303d992f453f787de31eb9cfde31"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm29/xm29.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm29/xm29.png",
+          "type": "File",
+          "artifact": {
+            "size": 12518,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm29/xm29.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Xm29/xm29.png",
+            "MD5": "f50121248c6b4da56a9c805de72e1638"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm3/xm3.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm3/xm3.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 60258,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm3/xm3.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Xm3/xm3.bbs.json",
+            "MD5": "2c1c44e80443dc9e266f0058dc4b175b"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm3/xm3.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm3/xm3.png",
+          "type": "File",
+          "artifact": {
+            "size": 12437,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm3/xm3.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Xm3/xm3.png",
+            "MD5": "cc9caed133e8b432238f5caf3bca1303"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm7/xm7.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm7/xm7.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 93611,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm7/xm7.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Xm7/xm7.bbs.json",
+            "MD5": "60bce8d33d0d4a4b8c17ce5d6594eddf"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm7/xm7.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm7/xm7.png",
+          "type": "File",
+          "artifact": {
+            "size": 16837,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/RifleGuns/Xm7/xm7.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/RifleGuns/Xm7/xm7.png",
+            "MD5": "5854ab5e8f08fa4fd020cad830acb232"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/AkSilencer(PointBlank)/ak_suppressor.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/AkSilencer(PointBlank)/ak_suppressor.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 1010,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/AkSilencer(PointBlank)/ak_suppressor.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/AkSilencer(PointBlank)/ak_suppressor.bbs.json",
+            "MD5": "258edde2a575b8b381decb6f2f50aa7e"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/AkSilencer(PointBlank)/ak_suppressor.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/AkSilencer(PointBlank)/ak_suppressor.png",
+          "type": "File",
+          "artifact": {
+            "size": 987,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/AkSilencer(PointBlank)/ak_suppressor.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/AkSilencer(PointBlank)/ak_suppressor.png",
+            "MD5": "e9baa709cc99e98785f524dec6cf0700"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/CycloneD2/muzzle_brake_cyclone_d2.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/CycloneD2/muzzle_brake_cyclone_d2.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 7284,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/CycloneD2/muzzle_brake_cyclone_d2.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/CycloneD2/muzzle_brake_cyclone_d2.bbs.json",
+            "MD5": "201e664b39a96ec93f2575778be12196"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/CycloneD2/muzzle_brake_cyclone_d2.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/CycloneD2/muzzle_brake_cyclone_d2.png",
+          "type": "File",
+          "artifact": {
+            "size": 445,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/CycloneD2/muzzle_brake_cyclone_d2.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/CycloneD2/muzzle_brake_cyclone_d2.png",
+            "MD5": "cc3ba7972af5cff925f135e24b18b066"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/DTK1/DTK1.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/DTK1/DTK1.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 23525,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/DTK1/DTK1.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/DTK1/DTK1.bbs.json",
+            "MD5": "169d1e7163307180ea29a37e4fd63ff0"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/DTK1/DTK1.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/DTK1/DTK1.png",
+          "type": "File",
+          "artifact": {
+            "size": 1355,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/DTK1/DTK1.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/DTK1/DTK1.png",
+            "MD5": "9b1ee01dc19df6cd7a32d9b1ec201858"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Mirage/muzzle_silence_mirage.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Mirage/muzzle_silence_mirage.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 5895,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Mirage/muzzle_silence_mirage.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/Mirage/muzzle_silence_mirage.bbs.json",
+            "MD5": "881676c2a91b1bc3810f648266695a25"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Mirage/muzzle_silence_mirage.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Mirage/muzzle_silence_mirage.png",
+          "type": "File",
+          "artifact": {
+            "size": 999,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Mirage/muzzle_silence_mirage.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/Mirage/muzzle_silence_mirage.png",
+            "MD5": "bd2f7aa9f1c4f3d0caca7493b8901331"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/PhantomSilenser/muzzle_silence_phantom_s1.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/PhantomSilenser/muzzle_silence_phantom_s1.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 6268,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/PhantomSilenser/muzzle_silence_phantom_s1.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/PhantomSilenser/muzzle_silence_phantom_s1.bbs.json",
+            "MD5": "a32d92c3d5553a89f62b5d06a178deb9"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/PhantomSilenser/muzzle_silence_phantom_s1.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/PhantomSilenser/muzzle_silence_phantom_s1.png",
+          "type": "File",
+          "artifact": {
+            "size": 31305,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/PhantomSilenser/muzzle_silence_phantom_s1.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/PhantomSilenser/muzzle_silence_phantom_s1.png",
+            "MD5": "31460f132c0cbda5937c1e0aa73c3e5d"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Pioner/muzzle_brake_pioneer.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Pioner/muzzle_brake_pioneer.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 14943,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Pioner/muzzle_brake_pioneer.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/Pioner/muzzle_brake_pioneer.bbs.json",
+            "MD5": "c13d3a1e1ed297642a09407523f4821d"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Pioner/muzzle_brake_pioneer.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Pioner/muzzle_brake_pioneer.png",
+          "type": "File",
+          "artifact": {
+            "size": 968,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Pioner/muzzle_brake_pioneer.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/Pioner/muzzle_brake_pioneer.png",
+            "MD5": "16b6f5141ba6939dbe950587f2148d6b"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Trex/muzzle_brake_trex.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Trex/muzzle_brake_trex.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 19971,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Trex/muzzle_brake_trex.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/Trex/muzzle_brake_trex.bbs.json",
+            "MD5": "f23bc93de14280f136e5f47ac3814f60"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Trex/muzzle_brake_trex.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Trex/muzzle_brake_trex.png",
+          "type": "File",
+          "artifact": {
+            "size": 682,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Trex/muzzle_brake_trex.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/Trex/muzzle_brake_trex.png",
+            "MD5": "a1566910d1ede245b1f85dca6ed29b84"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Trident/muzzle_compensator_trident.bbs.json",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Trident/muzzle_compensator_trident.bbs.json",
+          "type": "File",
+          "artifact": {
+            "size": 10266,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Trident/muzzle_compensator_trident.bbs.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/Trident/muzzle_compensator_trident.bbs.json",
+            "MD5": "598ffeb470aa0d042b04ef0ccfeccb2f"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Trident/muzzle_compensator_trident.png",
+          "name": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Trident/muzzle_compensator_trident.png",
+          "type": "File",
+          "artifact": {
+            "size": 751,
+            "path": "config/bbs/assets/models/Guns pack by ArtNerDrag/Silencers/Trident/muzzle_compensator_trident.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/Guns%20pack%20by%20ArtNerDrag/Silencers/Trident/muzzle_compensator_trident.png",
+            "MD5": "c30930bc0351a3c31377010693a0c266"
           }
         },
         {
@@ -10231,6 +11287,17 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/models/player/steve/alez.png",
+          "name": "config/bbs/assets/models/player/steve/alez.png",
+          "type": "File",
+          "artifact": {
+            "size": 519,
+            "path": "config/bbs/assets/models/player/steve/alez.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/models/player/steve/alez.png",
+            "MD5": "67709542267c202c6bc669667d16337d"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:config/bbs/assets/models/player/steve/ann.png",
           "name": "config/bbs/assets/models/player/steve/ann.png",
           "type": "File",
@@ -11144,6 +12211,17 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:config/bbs/assets/textures/creditos.gif",
+          "name": "config/bbs/assets/textures/creditos.gif",
+          "type": "File",
+          "artifact": {
+            "size": 1521501,
+            "path": "config/bbs/assets/textures/creditos.gif",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/assets/textures/creditos.gif",
+            "MD5": "e294fe4691d21311ca202845929ff6ee"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:config/bbs/assets/textures/domn.png",
           "name": "config/bbs/assets/textures/domn.png",
           "type": "File",
@@ -11529,6 +12607,17 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:config/bbs/data/films/machupichu_final.dat",
+          "name": "config/bbs/data/films/machupichu_final.dat",
+          "type": "File",
+          "artifact": {
+            "size": 8469,
+            "path": "config/bbs/data/films/machupichu_final.dat",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/data/films/machupichu_final.dat",
+            "MD5": "1e4cb56a4da9f1c310e2cc7c2f12209a"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:config/bbs/data/films/machupichu_intro.dat",
           "name": "config/bbs/data/films/machupichu_intro.dat",
           "type": "File",
@@ -11562,14 +12651,36 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:config/bbs/data/films/_machupichu_final/machupichu_final.2026_12_21_17_00.dat",
+          "name": "config/bbs/data/films/_machupichu_final/machupichu_final.2026_12_21_17_00.dat",
+          "type": "File",
+          "artifact": {
+            "size": 8464,
+            "path": "config/bbs/data/films/_machupichu_final/machupichu_final.2026_12_21_17_00.dat",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/data/films/_machupichu_final/machupichu_final.2026_12_21_17_00.dat",
+            "MD5": "4eb895ddd90ae05459ac0e549ddfa083"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:config/bbs/data/films/_machupichu_final/machupichu_final.2026_12_21_17_20.dat",
+          "name": "config/bbs/data/films/_machupichu_final/machupichu_final.2026_12_21_17_20.dat",
+          "type": "File",
+          "artifact": {
+            "size": 8477,
+            "path": "config/bbs/data/films/_machupichu_final/machupichu_final.2026_12_21_17_20.dat",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/data/films/_machupichu_final/machupichu_final.2026_12_21_17_20.dat",
+            "MD5": "2b9772f22cdfaee56cf1ba2d936bcd1a"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:config/bbs/settings/bbs.json",
           "name": "config/bbs/settings/bbs.json",
           "type": "File",
           "artifact": {
-            "size": 17150,
+            "size": 17163,
             "path": "config/bbs/settings/bbs.json",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/settings/bbs.json",
-            "MD5": "5863338016de901bd3a45b4f05429917"
+            "MD5": "9c98fbb7c9bbbb84178c8b07e6f274cc"
           }
         },
         {
@@ -11577,10 +12688,10 @@
           "name": "config/bbs/settings/categories.json",
           "type": "File",
           "artifact": {
-            "size": 1345,
+            "size": 1347,
             "path": "config/bbs/settings/categories.json",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/config/bbs/settings/categories.json",
-            "MD5": "3ef2ab3de44e38c7c006e1192f95eaf2"
+            "MD5": "f6a39c3d9b0cd793c71169571a65352b"
           }
         },
         {
@@ -15104,6 +16215,622 @@
           }
         },
         {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 520505,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-1.pcf",
+            "MD5": "e34e836681d6aab927aa9d89792fdd44"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-2.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-2.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-2.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-2.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-3.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-3.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-3.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-3.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-4.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-4.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-4.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.-4.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.0.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.0.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 1022941,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.0.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.0.pcf",
+            "MD5": "d801ca973bdd5377b2e9705354636c58"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 31377,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.1.pcf",
+            "MD5": "083f2cff2817e26d93cc01d9b81fa085"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.2.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.2.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 22495,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.2.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-1.2.pcf",
+            "MD5": "7e3ce0baffb96719366a30261881e2a4"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-2.-1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-2.-1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 974890,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-2.-1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-2.-1.pcf",
+            "MD5": "6667ddbe572ffe590e1c63b01f7bd3fb"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-2.-2.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-2.-2.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-2.-2.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-2.-2.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-2.0.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-2.0.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 21286,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-2.0.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-2.0.pcf",
+            "MD5": "d9bfe39db289f23896439908a693d739"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-3.-1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-3.-1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 292563,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-3.-1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-3.-1.pcf",
+            "MD5": "7fc5dcb5ccfef237a3dcd9fa57218764"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-3.-2.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-3.-2.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-3.-2.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-3.-2.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-3.0.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-3.0.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-3.0.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.-3.0.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 606552,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-1.pcf",
+            "MD5": "5e535fd1463cfcfce0376238a69f2de6"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-3.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-3.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20719,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-3.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-3.pcf",
+            "MD5": "235424dbbd0aa612596c34a6a61fc691"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-4.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-4.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 869756,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-4.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-4.pcf",
+            "MD5": "186e67586ee287f869c50432d3330bac"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-5.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-5.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-5.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.-5.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.0.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.0.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 1126016,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.0.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.0.pcf",
+            "MD5": "fee16dc9d49e703560665eb5994f7e6f"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 814469,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.1.pcf",
+            "MD5": "a4efb5588885706e700723fcb62d64b9"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.2.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.2.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 168629,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.2.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.0.2.pcf",
+            "MD5": "ed1d021a4a10420a2fbf1ea1762f0c14"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 22677,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-1.pcf",
+            "MD5": "f351ebdca38636f0a664667ffaed9ff4"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-3.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-3.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 35488,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-3.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-3.pcf",
+            "MD5": "6d0d616fe215053823d43eca2b6d99e7"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-4.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-4.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 70016,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-4.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-4.pcf",
+            "MD5": "522152f570ef1b7ecb142a8293b72d82"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-5.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-5.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-5.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.-5.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.0.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.0.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 97924,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.0.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.1.0.pcf",
+            "MD5": "12298d90917b4724d40091120e8a5baf"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.2.-3.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.2.-3.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20642,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.2.-3.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.2.-3.pcf",
+            "MD5": "58c80012045a30189c374f1978350a06"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.2.-4.pcf",
+          "name": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.2.-4.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20873,
+            "path": "farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.2.-4.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft886424142/minecraft/overworld/r.2.-4.pcf",
+            "MD5": "d21c8ce3b4b8e1af415000c2aa8795df"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 517931,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-1.pcf",
+            "MD5": "368f64b7721d7cd1bdab22b5e59143c5"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-2.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-2.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-2.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-2.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-3.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-3.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-3.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-3.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-4.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-4.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-4.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-4.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-5.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-5.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-5.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.-5.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.0.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.0.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 1452946,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.0.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.0.pcf",
+            "MD5": "ea481849e484fdf6c2732f8c6bc3e2d6"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 36462,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.1.pcf",
+            "MD5": "c30ba29d56e4da740103e690237eb06e"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.2.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.2.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 24849,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.2.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-1.2.pcf",
+            "MD5": "c8d8895a0ae69eceb4506b8d19dca055"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.-1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.-1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 1069196,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.-1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.-1.pcf",
+            "MD5": "8e9c7b06cb1afc89cd6dc9f391653ad7"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.-2.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.-2.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.-2.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.-2.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.0.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.0.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 32948,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.0.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.0.pcf",
+            "MD5": "691d19cc478cbd4246a9d9091ffe23aa"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-2.1.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-3.-1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-3.-1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 242605,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-3.-1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-3.-1.pcf",
+            "MD5": "60fe6fa40ecf11839a9cc280e6af2d85"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-3.-2.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-3.-2.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-3.-2.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-3.-2.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-3.0.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-3.0.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20488,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-3.0.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.-3.0.pcf",
+            "MD5": "77ed495bf2d600e1b18ae5253104bc46"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 733240,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-1.pcf",
+            "MD5": "4a9cb6596792082552569ac873a651ca"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-3.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-3.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 27494,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-3.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-3.pcf",
+            "MD5": "52c70239a5ce77efc9befa94abf6e278"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-4.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-4.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 941359,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-4.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-4.pcf",
+            "MD5": "2f8ff1bc8b6bbbef04b978a9f0b6f278"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-5.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-5.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 31693,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-5.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.-5.pcf",
+            "MD5": "bd84b081c331f3d7140a725acc491738"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.0.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.0.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 1005738,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.0.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.0.pcf",
+            "MD5": "d4750eff4894149741533d82801368ea"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 762651,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.1.pcf",
+            "MD5": "4756d20ac956523d35aac93f77b35087"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.2.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.2.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 195947,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.2.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.0.2.pcf",
+            "MD5": "277ce0570337f3a29a44a62ed7d90bde"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-1.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-1.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 35585,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-1.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-1.pcf",
+            "MD5": "667c6d3285a5d2a87be7fcec70124aef"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-3.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-3.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 35490,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-3.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-3.pcf",
+            "MD5": "b86fdd652d61f54558853951ec5ee8fd"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-4.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-4.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 148592,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-4.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-4.pcf",
+            "MD5": "f72ac211428356f98217b29ef7391b11"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-5.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-5.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 21639,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-5.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.-5.pcf",
+            "MD5": "945acba6665cf634239729c8e2aaf56c"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.0.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.0.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 132086,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.0.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.1.0.pcf",
+            "MD5": "a9f256a7e902e11dffdb018cc4295fe1"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.2.-3.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.2.-3.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20873,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.2.-3.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.2.-3.pcf",
+            "MD5": "a29413bd9082f4a515a3abf4243290db"
+          }
+        },
+        {
+          "id": "generated.file:Papita Peru Game:farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.2.-4.pcf",
+          "name": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.2.-4.pcf",
+          "type": "File",
+          "artifact": {
+            "size": 20719,
+            "path": "farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.2.-4.pcf",
+            "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/farsightpreview/servidor_de_minecraft944166749/minecraft/overworld/r.2.-4.pcf",
+            "MD5": "9bd73fc22da2e79e02ab2d51c706f9e2"
+          }
+        },
+        {
           "id": "generated.file:Papita Peru Game:mods/Axiom-6.0.5-for-MC1.20.1.jar",
           "name": "mods/Axiom-6.0.5-for-MC1.20.1.jar",
           "type": "File",
@@ -15185,10 +16912,10 @@
           "name": "options.txt",
           "type": "File",
           "artifact": {
-            "size": 5692,
+            "size": 5693,
             "path": "options.txt",
             "url": "https://raw.githubusercontent.com/Elite0974/pst-modpack/main/servers/Papita%20Peru%20Game/files/options.txt",
-            "MD5": "d4145ec7094c254b3d05e6bd93d1d4e9"
+            "MD5": "cebf9c0161bc94e2d2224b7dda59c730"
           }
         },
         {

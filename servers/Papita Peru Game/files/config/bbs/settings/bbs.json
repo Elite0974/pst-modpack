@@ -55,7 +55,7 @@
                                 "id": "preview",
                                 "type": "panel"
                             },
-                            "ratio": 0.73006994,
+                            "ratio": 0.7286713,
                             "second": {
                                 "id": "main",
                                 "type": "panel"
@@ -169,6 +169,14 @@
         "recent_data": {
             "films": [
                 {
+                    "id": "poste",
+                    "time": 1798631086866
+                },
+                {
+                    "id": "escaleras_ascensor",
+                    "time": 1798630389803
+                },
+                {
                     "id": "fondo",
                     "time": 1797643696367
                 },
@@ -239,14 +247,6 @@
                 {
                     "id": "instruciones_aguaycemento",
                     "time": 1793801002844
-                },
-                {
-                    "id": "heli",
-                    "time": 1793729673164
-                },
-                {
-                    "id": "sanmiguel_puente",
-                    "time": 1793729570056
                 }
             ],
             "models": [
@@ -320,8 +320,8 @@
         "language": "es_es",
         "click_sound": false,
         "trackpad_scrolling": true,
-        "fov": 89.59695,
-        "recent_colors": [16711680, 1375666176, 1914008582, -15371257, -13829872, -12517632, -65536, -33536, -1055773, -16777216, 2006227207, -16717825, -16711681, -16744449, -15157306, -15153553, -1447447, -1, -1088727809, -15051777, 454841855, -1843972202, 0, -12288, 16764928, -24064, -16711705],
+        "fov": 90.0,
+        "recent_colors": [-2048202006, 16711680, 1375666176, 1914008582, -15371257, -13829872, -12517632, -65536, -33536, -1055773, -16777216, 2006227207, -16717825, -16711681, -16744449, -15157306, -15153553, -1447447, -1, -1088727809, -15051777, 454841855, -1843972202, 0, -12288, 16764928, -24064, -16711705],
         "taskbar_side": 0,
         "replay_sections_filter_migrated": true,
         "track_styles": {},
@@ -432,12 +432,12 @@
             }
         },
         "preview_icons_auto_hide": false,
-        "center_lines": true,
+        "center_lines": false,
         "preview_custom_width": 1280,
         "clip_preview": true,
         "crosshair": false,
         "preview_custom_height": 720,
-        "rule_of_thirds": true,
+        "rule_of_thirds": false,
         "ik_debug": {
             "dashed": false,
             "joints": {

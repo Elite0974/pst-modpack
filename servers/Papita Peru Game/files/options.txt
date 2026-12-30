@@ -31,9 +31,9 @@ glintStrength:0.75
 damageTiltStrength:1.0
 highContrast:false
 gamma:1.0
-renderDistance:6
+renderDistance:16
 simulationDistance:5
-entityDistanceScaling:1.0
+entityDistanceScaling:5.0
 guiScale:2
 particles:0
 maxFps:120
